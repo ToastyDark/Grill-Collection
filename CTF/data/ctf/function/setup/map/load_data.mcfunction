@@ -200,6 +200,16 @@ $data modify storage ctf:game team2.color set from storage ctf:map $(map).team2.
 execute unless data storage ctf:game team2.color run data modify storage ctf:game team2.color set value blue
 function ctf:setup/team/color with storage ctf:game team2
 
+# ---- Team Color Displays ----
+# Team 1
+data remove storage ctf:game team1.color_caps
+$data modify storage ctf:game team1.color_caps set from storage ctf:map $(map).team1.color_caps
+execute unless data storage ctf:game team1.color_caps run function ctf:setup/scoreboard/fix_caps with storage ctf:game team1
+# Team 2
+data remove storage ctf:game team2.color_caps
+$data modify storage ctf:game team2.color_caps set from storage ctf:map $(map).team2.color_caps
+execute unless data storage ctf:game team2.color_caps run function ctf:setup/scoreboard/fix_caps with storage ctf:game team2
+
 
 # Remove Flag Colors First
 #data remove storage ctf:game team1.flag_color

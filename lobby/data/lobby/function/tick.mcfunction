@@ -4,3 +4,6 @@ data modify storage lobby:temp queue set from storage lobby:registry lobbies
 
 # Begin loop to check/process each lobby
 function lobby:zone/next
+
+# Creation Tick
+function lobby:add/tick

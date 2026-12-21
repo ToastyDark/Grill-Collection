@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": "{lobby_wand:true}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "lobby:add/wand/use"
+  }
+}

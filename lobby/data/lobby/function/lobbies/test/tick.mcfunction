@@ -1,0 +1,1 @@
+particle flame ~ ~2 ~ 0 0 0 0 1 force

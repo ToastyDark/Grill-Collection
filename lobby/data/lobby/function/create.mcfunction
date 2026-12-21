@@ -9,7 +9,7 @@ execute if data storage lobby:create session run return run tellraw @s {text:"So
 
 # Start Lobby creation
 # Create a session for lobby creation
-$data modify storage lobby:create session set {id:"$(id)"}
+$data modify storage lobby:create session set value {id:"$(id)"}
 
 # Tag player
 tag @s add lobby_creating

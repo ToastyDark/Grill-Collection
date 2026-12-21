@@ -1,7 +1,7 @@
 # Usage: /function lobby:create {id:"ctf"}
 
 # Stop if lobby already exists
-execute if data storage lobby:registry lobbies[{id:"$(id)"}] run return run tellraw @s {text:"A lobby called '$(id) already exists",color:"red"}
+$execute if data storage lobby:registry lobbies[{id:"$(id)"}] run return run tellraw @s {text:"A lobby called '$(id) already exists",color:"red"}
 
 # Stop if someone else is creating a lobby
 execute if data storage lobby:create session run return run tellraw @s {text:"Someone is already creating a lobby. Please wait.",color:"red"}

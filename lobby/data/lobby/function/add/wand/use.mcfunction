@@ -3,6 +3,7 @@ advancement revoke @s only lobby:create/wand_use
 
 # Stop if cooldown is up
 execute if score $lobby_wand_cd value matches 1.. run return fail
+scoreboard players set $lobby_wand_cd value 10
 
 # Reset timeout after wand
 scoreboard players set $lobby_create_timer value 1200

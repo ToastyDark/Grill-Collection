@@ -11,3 +11,6 @@ playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1.8
 
 # Measure the axis (for dx, dy, dz)
 function lobby:add/measure
+
+# Show summary after setting corners
+function lobby:add/summary

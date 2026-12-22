@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:can_break": [
+          {
+            "blocks": [
+              "minecraft:tnt"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "can_break": true
+      }
+    }
+  ]
+}

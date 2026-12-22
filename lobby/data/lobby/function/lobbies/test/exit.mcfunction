@@ -1,0 +1,1 @@
+title @s title {"text":"You Exited the Lobby","color":red}

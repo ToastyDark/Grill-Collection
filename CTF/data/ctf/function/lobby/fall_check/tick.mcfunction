@@ -1,6 +1,12 @@
 # Check if player is in lobby
 execute unless entity @s[tag=ctf_lobby] run return fail
 
+# Check if player isn't in void
+execute unless entity @s[nbt={Dimension:"minecraft:void"}] run return fail
+
+# 
+execute unless entity @s[gamemode=adventure] run return fail
+
 # If player below Y level, tp
 execute unless entity @s[scores={y=..55}] run return fail
 

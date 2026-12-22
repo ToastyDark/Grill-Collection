@@ -1,4 +1,4 @@
 # Run Leave Functions
-$function lobby:lobbies/$(id)/exit
+$function lobby:lobbies/$(id)/leave
 # Leave Global Team
 team leave lobby_inside

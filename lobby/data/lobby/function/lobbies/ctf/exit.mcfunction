@@ -1,0 +1,1 @@
+function ctf:lobby/area/leave

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grill Server Docs / transportu</title>
+    <div style="width:28em; margin-left: 3em; margin-top: 3em;">
+    <a href="index.html">[Index]</a><br>
+    <span style="background-color: blue; color:white; padding-right: 6em;" href="../index.html">Grill Server Docs / transportu</span><br>
+    <br>
+	Usage
+	<div style="margin-left: .5em">
+		<br>
+	  You can create a potion item by running "transportu:make/make_(DIMENSION)", where (DIMENSION) is one of: end, overworld, nether, clone, minigames, or void.
+		<br> <br>
+	  <div style="outline: 2px solid blue">
+	  <div style="padding: 1em">
+	  You can also create a potion item using "transportu:make/makedirect" requiring the following storage parameters:
+	    <div style="margin-left: .5em">
+		<br>
+		<span style="color:blue">temp_x</span> destination X coordinate <br>
+		<span style="color:blue">temp_y</span> destination Y coordinate <br>
+		<span style="color:blue">temp_z</span> destination Z coordinate <br>
+		<span style="color:blue">temp_rx</span> destination X rotation <br>
+		<span style="color:blue">temp_rz</span> destination Z rotation <br>
+		<span style="color:blue">world</span> dimension id, e.g. minecraft:overworld <br>
+		<span style="color:blue">world_lore</span> dimension name, e.g. The Overworld <br>
+		<span style="color:blue">destination*</span> destination id, e.g. mansion<br>
+		<span style="color:blue">destination_lore</span> destination name, e.g. The Mansion <br>
+		<span style="color:blue">color</span> the color of the teleport dust particles. Uses <a href="https://minecraft.wiki/w/Particle_format">float colors.</a> <br>
+		<span style="color:blue">potion_color</span> the color of the potion. Uses <a href="https://minecraft.wiki/w/Effect_colors">decimal colors</a> <br>
+		<br>
+		*destination may be unused. I gotta check this...
+		</div>
+	  </div>
+	  </div>
+		<br>
+	  This will give you a potion item which when consumed, will teleport you to the coordinates the potion was created at, in the given dimension.
+	    <br> <br>
+	  The destination is stored in the item's data, and will be retained when the item is dropped, stored in chests, stored in saved hotbars, etc.
+	    <br> <hr> <br>
+	  You can also get a predefined potion using "/function transportu:give/(DESTINATION)", or use "/function transportu:giveall" to get all existing predefined potions.
+	  <br><br>
+	  In addition to potions, you can use "/function transportu:give/carrot" to get an item to teleport between minecraft:clone and minecraft:void, or teleport manually using "/function transportu:teleport_void_clone".
+	</div>
+	
+	<br>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    </div>
+  </head>
+  <body>
+  </body>
+</html>

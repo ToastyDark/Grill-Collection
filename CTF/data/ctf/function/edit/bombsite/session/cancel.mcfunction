@@ -9,4 +9,4 @@ scoreboard players reset $bombsite_edit_id temp
 
 # Clear storage
 execute store result storage ctf:temp bombsite_editor.cancel.id int 1 run scoreboard players get @s id
-#function ctf:edit/bombsite/session/cancel_clear with storage ctf:temp bombsite_editor.cancel 
+function ctf:edit/bombsite/session/cancel_clear with storage ctf:temp bombsite_editor.cancel 

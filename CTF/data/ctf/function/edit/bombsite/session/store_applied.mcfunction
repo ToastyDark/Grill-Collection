@@ -4,7 +4,7 @@ $data modify storage ctf:temp bombsite_editor.player.$(id).time_to_explode set v
 $data modify storage ctf:temp bombsite_editor.player.$(id).gives_points set value $(gives_point)
 
 # Save
-function ctf:edit/bombsite/session/save_add
+$function ctf:edit/bombsite/session/save_add with storage ctf:temp bombsite_editor.player.$(id)
 
 # End Save
 function ctf:edit/bombsite/session/save_msg

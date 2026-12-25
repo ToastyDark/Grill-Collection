@@ -9,35 +9,69 @@
   "inputs": [
     {
       "type": "minecraft:single_option",
-      "key": "",
+      "key": "team",
       "label": {
         "text": "Team",
-        "color": "red"
+        "color": "white"
       },
       "label_visible": true,
       "options": [
         {
-          "id": "team_1",
+          "id": "1",
           "display": {
             "text": "Team 1",
             "type": "text",
             "color": "red"
-          }
+          },
+          "initial": true
         },
         {
-          "id": "team_2",
+          "id": "2",
           "display": {
             "text": "Team 2",
             "color": "blue"
           }
         }
       ]
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "time_to_explode",
+      "label": {
+        "text": "Time to Explode"
+      },
+      "start": 1,
+      "end": 30,
+      "step": 1,
+      "initial": 15
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "points",
+      "label": {
+        "text": "Gives Points?"
+      },
+      "initial": true
     }
   ],
   "yes": {
-    "label": ""
+    "label": {
+      "text": "Save",
+      "color": "green"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "function ctf:edit/bombsite/session/apply {team_num:$(team),time_to_explode:$(time_to_explode),gives_point:$(points)}"
+    }
   },
   "no": {
-    "label": ""
+    "label": {
+      "text": "Cancel",
+      "color": "red"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "function ctf:edit/bombsite/session/cancel"
+    }
   }
 }

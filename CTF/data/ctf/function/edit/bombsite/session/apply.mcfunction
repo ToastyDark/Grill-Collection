@@ -6,4 +6,4 @@ $data modify storage ctf:temp bombsite_editor.apply set value {team_num:$(team_n
 execute store result storage ctf:temp bombsite_editor.apply.id int 1 run scoreboard players get @s id
 
 # Apply to Bombsite
-function ctf:edit/bombsite/session/save with storage ctf:temp bombsite_editor.apply
+function ctf:edit/bombsite/session/store_applied with storage ctf:temp bombsite_editor.apply

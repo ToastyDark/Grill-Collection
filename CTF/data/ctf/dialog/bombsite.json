@@ -60,8 +60,8 @@
       "color": "green"
     },
     "action": {
-      "type": "minecraft:run_command",
-      "command": "function ctf:edit/bombsite/session/apply {team_num:$(team),time_to_explode:$(time_to_explode),gives_point:$(points)}"
+      "type": "minecraft:dynamic/run_command",
+      "template": "function ctf:edit/bombsite/session/apply {team_num:$(team),time_to_explode:$(time_to_explode),gives_point:$(points)}"
     }
   },
   "no": {
